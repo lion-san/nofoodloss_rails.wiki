@@ -5,3 +5,6 @@
 `$ bundle update  `  
 `$ bundle install  `  
 `$ rails generate rspec:install  `  
+
+#参照
+  http://gascar-shunt.tumblr.com/post/65236279971/rails-4-bootstrap-3-glyphicon
