@@ -6,5 +6,8 @@
 `$ bundle install  `  
 `$ rails generate rspec:install  `  
 
+##テーブルの作成
+`$ rake db:migrate  `  
+
 #参照
   http://gascar-shunt.tumblr.com/post/65236279971/rails-4-bootstrap-3-glyphicon
