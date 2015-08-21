@@ -14,5 +14,8 @@
 `$ rake db:migrate  `  
 `$ rake db:populate  ` 
 
+##Herokuでのセットアップ作業
+`$ heroku rake db:migrate  ` 
+
 #参照
   http://gascar-shunt.tumblr.com/post/65236279971/rails-4-bootstrap-3-glyphicon
